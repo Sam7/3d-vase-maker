@@ -1,0 +1,25 @@
+# Dependencies
+/node_modules
+
+# Next.js
+/.next/
+/out/
+
+# Production
+/build
+
+# Testing
+/coverage
+/playwright-report/
+/test-results/
+/blob-report/
+
+# Storybook
+/storybook-static
+
+# Misc
+.DS_Store
+*.pem
+.env*.local
+*.tsbuildinfo
+next-env.d.ts
